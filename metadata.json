@@ -1,0 +1,8 @@
+{
+  "name": "EdTech Strategy Architect",
+  "description": "Nền tảng quản lý lớp học thông minh và hỗ trợ thiết kế, phát triển hệ sinh thái giáo dục số thế hệ mới dựa trên AI và phân tích dữ liệu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
